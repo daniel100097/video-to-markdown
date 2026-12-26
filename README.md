@@ -1,3 +1,5 @@
+<img src="assets/logo.svg" width="64" height="64" alt="Video to Markdown logo">
+
 # Video to Markdown
 
 Rust CLI that extracts stable OCR changes from a video with embedded `ffmpeg` and embedded OCR models, then writes change-only Markdown.
